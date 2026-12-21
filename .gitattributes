@@ -1,0 +1,4 @@
+# Preserve the generated CSV checksums and recognize CRLF record endings.
+rawdata/pcap/*.csv -text whitespace=cr-at-eol
+rawdata/pcap/mms-reconstructed.pcap filter=lfs diff=lfs merge=lfs -text
+rawdata/pcap/mms-map.csv filter=lfs diff=lfs merge=lfs -text
